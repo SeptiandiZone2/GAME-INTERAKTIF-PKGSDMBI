@@ -1,0 +1,10 @@
+{
+  "name": "Miko\u0027s English Adventure",
+  "description": "Game petualangan belajar Bahasa Inggris interaktif untuk SD Kelas 3 (6 Chapter, 48 Soal) lengkap dengan pelafalan suara dan Mode Kamera Loncat untuk Papan Interaktif Digital (PID).",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
