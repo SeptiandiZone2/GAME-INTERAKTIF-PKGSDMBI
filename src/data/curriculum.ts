@@ -1,3 +1,9 @@
+import championMedalImg from '../assets/images/champion_medal_crest_1795809157081.jpg';
+import gardenPetsImg from '../assets/images/chapter_garden_pets_1795809156558.jpg';
+import villageSceneImg from '../assets/images/chapter_village_scene_1795809155455.jpg';
+import mapBannerImg from '../assets/images/island_sunrise_map_1795809156275.jpg';
+import mikoHeroImg from '../assets/images/miko_mascot_hero_1795809153106.jpg';
+
 export type QuestionType = 'choice' | 'listen' | 'builder';
 
 export interface ChoiceOption {
@@ -44,11 +50,11 @@ export interface Chapter {
 }
 
 export const ASSETS = {
-  mikoHero: '/src/assets/images/miko_mascot_hero_1795809153106.jpg',
-  mapBanner: '/src/assets/images/island_sunrise_map_1795809156275.jpg',
-  villageScene: '/src/assets/images/chapter_village_scene_1795809155455.jpg',
-  gardenPets: '/src/assets/images/chapter_garden_pets_1795809156558.jpg',
-  championMedal: '/src/assets/images/champion_medal_crest_1795809157081.jpg',
+  mikoHero: mikoHeroImg,
+  mapBanner: mapBannerImg,
+  villageScene: villageSceneImg,
+  gardenPets: gardenPetsImg,
+  championMedal: championMedalImg,
 } as const;
 
 export const CHAPTERS: Chapter[] = [
